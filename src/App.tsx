@@ -126,14 +126,14 @@ const App = () => (
             </ProtectedRoute>
           } />
           <Route path="/backups" element={
-            <ProtectedRoute requiredRole="admin">
+            <ProtectedRoute requiredRole="admin" adminOnly>
               <MainLayout>
                 <Backups />
               </MainLayout>
             </ProtectedRoute>
           } />
           <Route path="/usuarios" element={
-            <ProtectedRoute requiredRole="admin">
+            <ProtectedRoute requiredRole="admin" adminOnly>
               <MainLayout>
                 <Users />
               </MainLayout>
